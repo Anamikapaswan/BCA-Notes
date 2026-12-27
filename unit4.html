@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4 - Eulerian & Hamiltonian Graph</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Unit 4 - Eulerian & Hamiltonian Graph</h1>
+    <button class="back-card-btn"
+onclick="window.location.href='index.html#units'">
+    ← Back to Cards
+</button>
+
+    <section class="notes-section">
+
+        <h2>Unit 4 Study Material</h2>
+
+<!-- UNIT 4: Q1 -->
+<details class="question-card">
+<summary>Q1. What is an Eulerian Graph?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>An Eulerian Graph is a connected graph that contains an Euler circuit. An Euler circuit is a closed trail that uses every edge exactly once.</p>
+
+<h4>Important Properties</h4>
+<p>1. Every vertex has even degree.</p>
+<p>2. The graph must be connected, ignoring isolated vertices.</p>
+<p>3. Every edge is traversed exactly once in an Euler circuit.</p>
+
+<h4>Example</h4>
+<p>A cycle graph C4 is Eulerian because every vertex has degree 2.</p>
+
+<h4>Exam Question</h4>
+<p>Define Eulerian Graph and explain its properties with an example.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q2 -->
+<details class="question-card">
+<summary>Q2. What is an Euler Trail and Euler Circuit?</summary>
+<div class="answer">
+<h4>Euler Trail</h4>
+<p>An Euler Trail is a trail that uses every edge of a graph exactly once.</p>
+
+<h4>Euler Circuit</h4>
+<p>An Euler Circuit is an Euler Trail that starts and ends at the same vertex.</p>
+
+<h4>Important Conditions</h4>
+<p>1. A connected graph has an Euler circuit if every vertex has even degree.</p>
+<p>2. A connected graph has an open Euler trail if exactly two vertices have odd degree.</p>
+<p>3. An Euler circuit is always closed.</p>
+
+<h4>Example</h4>
+<p>A cycle A-B-C-D-A is an Euler circuit.</p>
+
+<h4>Exam Question</h4>
+<p>Differentiate between Euler Trail and Euler Circuit.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q3 -->
+<details class="question-card">
+<summary>Q3. State the Conditions for an Eulerian Graph.</summary>
+<div class="answer">
+<h4>Conditions</h4>
+<p>1. The graph must be connected after ignoring isolated vertices.</p>
+<p>2. Every vertex must have even degree.</p>
+<p>3. Every edge must be included exactly once in the Euler circuit.</p>
+
+<h4>Important Theorem</h4>
+<p>A connected undirected graph is Eulerian if and only if every vertex has even degree.</p>
+
+<h4>Example</h4>
+<p>In a cycle graph C3, all three vertices have degree 2. Therefore, it is Eulerian.</p>
+
+<h4>Exam Question</h4>
+<p>State and explain the necessary and sufficient condition for an Eulerian graph.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q4 -->
+<details class="question-card">
+<summary>Q4. What is a Semi-Eulerian Graph?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A connected graph that has an open Euler trail but does not have an Euler circuit is called a Semi-Eulerian Graph.</p>
+
+<h4>Important Properties</h4>
+<p>1. Exactly two vertices have odd degree.</p>
+<p>2. All remaining vertices have even degree.</p>
+<p>3. The Euler trail starts at one odd-degree vertex and ends at the other.</p>
+
+<h4>Example</h4>
+<p>A simple path A-B-C has two odd-degree vertices A and C. It is Semi-Eulerian.</p>
+
+<h4>Exam Question</h4>
+<p>Define Semi-Eulerian Graph and explain its properties.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q5 -->
+<details class="question-card">
+<summary>Q5. What is a Hamiltonian Graph?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Hamiltonian Graph is a graph that contains a Hamiltonian cycle.</p>
+
+<h4>Hamiltonian Cycle</h4>
+<p>A Hamiltonian Cycle is a cycle that visits every vertex exactly once and returns to the starting vertex.</p>
+
+<h4>Important Properties</h4>
+<p>1. Every vertex is visited exactly once, except the repeated starting vertex at the end.</p>
+<p>2. It is a closed cycle.</p>
+<p>3. It focuses on vertices rather than edges.</p>
+
+<h4>Example</h4>
+<p>A cycle A-B-C-D-A visits all four vertices exactly once before returning to A.</p>
+
+<h4>Exam Question</h4>
+<p>Define Hamiltonian Graph and Hamiltonian Cycle with an example.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q6 -->
+<details class="question-card">
+<summary>Q6. What is a Hamiltonian Path?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Hamiltonian Path is a path that visits every vertex of a graph exactly once.</p>
+
+<h4>Important Points</h4>
+<p>1. It visits all vertices.</p>
+<p>2. It does not repeat any vertex.</p>
+<p>3. It need not return to the starting vertex.</p>
+
+<h4>Difference</h4>
+<p>A Hamiltonian Path is open, while a Hamiltonian Cycle is closed.</p>
+
+<h4>Example</h4>
+<p>A-B-C-D is a Hamiltonian Path if all four vertices are distinct.</p>
+
+<h4>Exam Question</h4>
+<p>Define Hamiltonian Path and differentiate it from Hamiltonian Cycle.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q7 -->
+<details class="question-card">
+<summary>Q7. Explain the Difference Between Eulerian and Hamiltonian Graphs.</summary>
+<div class="answer">
+<h4>Eulerian Graph</h4>
+<p>1. It uses every edge exactly once.</p>
+<p>2. It focuses on edges.</p>
+<p>3. It contains an Euler circuit.</p>
+<p>4. Every vertex has even degree in a connected Eulerian graph.</p>
+
+<h4>Hamiltonian Graph</h4>
+<p>1. It visits every vertex exactly once in a Hamiltonian cycle.</p>
+<p>2. It focuses on vertices.</p>
+<p>3. It contains a Hamiltonian cycle.</p>
+<p>4. There is no simple necessary and sufficient degree condition for all Hamiltonian graphs.</p>
+
+<h4>Exam Question</h4>
+<p>Differentiate between Eulerian and Hamiltonian Graphs.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q8 -->
+<details class="question-card">
+<summary>Q8. Explain Dirac's Theorem.</summary>
+<div class="answer">
+<h4>Statement</h4>
+<p>Dirac's Theorem states that a simple graph with n vertices, where n is at least 3, is Hamiltonian if every vertex has degree at least n/2.</p>
+
+<h4>Mathematical Form</h4>
+<p>deg(v) ≥ n/2 for every vertex v.</p>
+
+<h4>Important Points</h4>
+<p>1. The graph must be simple.</p>
+<p>2. The graph must have at least 3 vertices.</p>
+<p>3. This is a sufficient condition, not a necessary condition.</p>
+
+<h4>Example</h4>
+<p>For a simple graph with 4 vertices, if every vertex has degree at least 2, Dirac's theorem guarantees that the graph is Hamiltonian.</p>
+
+<h4>Exam Question</h4>
+<p>State and explain Dirac's Theorem with an example.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q9 -->
+<details class="question-card">
+<summary>Q9. Explain Ore's Theorem.</summary>
+<div class="answer">
+<h4>Statement</h4>
+<p>Ore's Theorem states that a simple graph with n vertices, where n is at least 3, is Hamiltonian if the sum of degrees of every pair of non-adjacent vertices is at least n.</p>
+
+<h4>Mathematical Form</h4>
+<p>deg(u) + deg(v) ≥ n</p>
+<p>For every pair of non-adjacent vertices u and v.</p>
+
+<h4>Important Points</h4>
+<p>1. The graph must be simple.</p>
+<p>2. It must have at least 3 vertices.</p>
+<p>3. It is a sufficient condition for Hamiltonicity.</p>
+
+<h4>Exam Question</h4>
+<p>State and explain Ore's Theorem.</p>
+</div>
+</details>
+
+<!-- UNIT 4: Q10 -->
+<details class="question-card">
+<summary>Q10. Explain Applications of Eulerian and Hamiltonian Graphs.</summary>
+<div class="answer">
+<h4>Applications of Eulerian Graphs</h4>
+<p>1. Route inspection problems.</p>
+<p>2. Street sweeping and postal delivery routes.</p>
+<p>3. Network inspection.</p>
+<p>4. Drawing paths without repeating edges.</p>
+
+<h4>Applications of Hamiltonian Graphs</h4>
+<p>1. Travelling Salesperson Problem.</p>
+<p>2. Route planning.</p>
+<p>3. Scheduling problems.</p>
+<p>4. Circuit design and optimization.</p>
+
+<h4>Important Difference</h4>
+<p>Eulerian Graphs focus on covering every edge, while Hamiltonian Graphs focus on visiting every vertex.</p>
+
+<h4>Exam Question</h4>
+<p>Explain the practical applications of Eulerian and Hamiltonian Graphs.</p>
+</div>
+</details>
+
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

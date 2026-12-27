@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 2 - Mathematical Logic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="logic-content" class="notes-section">
+
+        <h2>Unit 2 - Study Material</h2>
+        <button class="back-card-btn"
+onclick="window.location.href='index.html#units'">
+    ← Back to Cards
+</button>
+
+        <details class="question-card">
+            <summary>Q1. What is Mathematical Logic?</summary>
+            <div class="answer">
+
+    <h4>Definition</h4>
+    <p>
+        Mathematical Logic is the branch of mathematics
+        that deals with logical reasoning, statements
+        and their truth values.
+    </p>
+
+    <h4>Important Points</h4>
+    <p>1. It is used to check whether an argument is valid.</p>
+    <p>2. It uses symbols to represent statements.</p>
+    <p>3. It is useful in computer science and mathematics.</p>
+
+    <h4>Applications</h4>
+    <p>1. Computer Programming</p>
+    <p>2. Digital Circuits</p>
+    <p>3. Artificial Intelligence</p>
+
+    <h4>Example</h4>
+    <p>Statement: 2 + 3 = 5</p>
+    <p>Truth Value: True</p>
+
+    <h4>Exam Question</h4>
+    <p>Define Mathematical Logic and explain its applications.</p>
+
+</div>
+        </details>
+
+        <details class="question-card">
+            <summary>Q2. What is a Proposition?</summary>
+            <div class="answer">
+
+    <h4>Definition</h4>
+    <p>
+        A proposition is a declarative statement
+        that has exactly one truth value, either True
+        or False, but not both.
+    </p>
+
+    <h4>Types of Propositions</h4>
+
+    <p><b>1. Simple Proposition:</b>
+    A statement that cannot be divided into smaller propositions.</p>
+
+    <p><b>2. Compound Proposition:</b>
+    A statement formed by combining two or more simple propositions
+    using logical connectives.</p>
+
+    <h4>Examples</h4>
+    <p>1. 2 + 3 = 5 → True</p>
+    <p>2. 5 is an even number → False</p>
+
+    <h4>Non-Proposition</h4>
+    <p>"What is your name?" is not a proposition because
+    it is a question and has no truth value.</p>
+
+    <h4>Important Point</h4>
+    <p>Propositions are generally represented by small letters
+    such as p, q and r.</p>
+
+    <h4>Exam Question</h4>
+    <p>Define proposition and explain its types with examples.</p>
+
+</div>
+        </details>
+
+        <details class="question-card">
+            <summary>Q3. What are Logical Connectives?</summary>
+           <div class="answer">
+
+    <h4>Definition</h4>
+    <p>
+        Logical Connectives are symbols used to combine or modify
+        two or more propositions.
+    </p>
+
+    <h4>Types of Logical Connectives</h4>
+
+    <p><b>1. AND (∧):</b> True only when both statements are True.</p>
+
+    <p><b>2. OR (∨):</b> True when at least one statement is True.</p>
+
+    <p><b>3. NOT (¬):</b> Reverses the truth value of a statement.</p>
+
+    <p><b>4. Implication (→):</b> If p is true, then q is true.</p>
+
+    <p><b>5. Biconditional (↔):</b> True when both statements have the same truth value.</p>
+
+    <h4>Truth Table</h4>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>p</th>
+            <th>q</th>
+            <th>p ∧ q</th>
+            <th>p ∨ q</th>
+        </tr>
+        <tr>
+            <td>T</td>
+            <td>T</td>
+            <td>T</td>
+            <td>T</td>
+        </tr>
+        <tr>
+            <td>T</td>
+            <td>F</td>
+            <td>F</td>
+            <td>T</td>
+        </tr>
+        <tr>
+            <td>F</td>
+            <td>T</td>
+            <td>F</td>
+            <td>T</td>
+        </tr>
+        <tr>
+            <td>F</td>
+            <td>F</td>
+            <td>F</td>
+            <td>F</td>
+        </tr>
+    </table>
+
+    <h4>Example</h4>
+    <p>p = 2 is even (True)</p>
+    <p>q = 5 is odd (True)</p>
+    <p>p ∧ q = True</p>
+    <p>p ∨ q = True</p>
+    <p>¬p = False</p>
+
+    <h4>Important Symbols</h4>
+    <p>AND = ∧</p>
+    <p>OR = ∨</p>
+    <p>NOT = ¬</p>
+    <p>Implication = →</p>
+    <p>Biconditional = ↔</p>
+
+    <h4>Exam Question</h4>
+    <p>Define Logical Connectives and explain their types with examples.</p>
+
+</div>
+        </details>
+
+        <details class="question-card">
+            <summary>Q4. Explain Truth Tables.</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A Truth Table is a table that shows all possible truth values of logical propositions and their combinations.</p>
+
+        <h4>Important Points</h4>
+        <p>1. T represents True.</p>
+        <p>2. F represents False.</p>
+        <p>3. For n propositions, the number of rows is 2ⁿ.</p>
+        <p>4. Truth tables are used to check logical expressions.</p>
+
+        <h4>Truth Table of AND</h4>
+        <table border="1" cellpadding="8">
+            <tr><th>p</th><th>q</th><th>p ∧ q</th></tr>
+            <tr><td>T</td><td>T</td><td>T</td></tr>
+            <tr><td>T</td><td>F</td><td>F</td></tr>
+            <tr><td>F</td><td>T</td><td>F</td></tr>
+            <tr><td>F</td><td>F</td><td>F</td></tr>
+        </table>
+
+        <h4>Example</h4>
+        <p>If p and q are two propositions, total rows = 2² = 4.</p>
+
+        <h4>Applications</h4>
+        <p>1. Digital Electronics</p>
+        <p>2. Computer Programming</p>
+        <p>3. Mathematical Logic</p>
+
+        <h4>Exam Question</h4>
+        <p>Define Truth Table and construct the truth table for AND and OR operations.</p>
+    </div>
+</details>
+        </details>
+
+        <details class="question-card">
+            <summary>Q5. What is Tautology?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A Tautology is a compound proposition that is always true for all possible truth values.</p>
+
+        <h4>Important Points</h4>
+        <p>1. Its final truth value is always True.</p>
+        <p>2. It is independent of the truth values of individual propositions.</p>
+        <p>3. It is represented by T.</p>
+
+        <h4>Example</h4>
+        <p>p ∨ ¬p</p>
+        <table border="1" cellpadding="8">
+            <tr><th>p</th><th>¬p</th><th>p ∨ ¬p</th></tr>
+            <tr><td>T</td><td>F</td><td>T</td></tr>
+            <tr><td>F</td><td>T</td><td>T</td></tr>
+        </table>
+
+        <h4>Important Formula</h4>
+        <p>p ∨ ¬p ≡ T</p>
+
+        <h4>Exam Question</h4>
+        <p>Define Tautology with a suitable example and truth table.</p>
+    </div>
+</details>
+        </details>
+
+        <details class="question-card">
+            <summary>Q6. What is Contradiction?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A Contradiction is a compound proposition that is always false for all possible truth values.</p>
+
+        <h4>Important Points</h4>
+        <p>1. Its final truth value is always False.</p>
+        <p>2. It is the opposite of a tautology.</p>
+        <p>3. It is represented by F.</p>
+
+        <h4>Example</h4>
+        <p>p ∧ ¬p</p>
+        <table border="1" cellpadding="8">
+            <tr><th>p</th><th>¬p</th><th>p ∧ ¬p</th></tr>
+            <tr><td>T</td><td>F</td><td>F</td></tr>
+            <tr><td>F</td><td>T</td><td>F</td></tr>
+        </table>
+
+        <h4>Important Formula</h4>
+        <p>p ∧ ¬p ≡ F</p>
+
+        <h4>Exam Question</h4>
+        <p>Define Contradiction and explain with an example.</p>
+    </div>
+</details>
+        </details>
+
+        <details class="question-card">
+            <summary>Q7. What is Logical Equivalence?</summary>
+            <div class="answer">
+        <h4>Definition</h4>
+        <p>Two propositions are logically equivalent if they have the same truth values in every possible case.</p>
+
+        <h4>Symbol</h4>
+        <p>Logical Equivalence is represented by ≡.</p>
+
+        <h4>Important Laws</h4>
+        <p><b>1. Identity Law:</b> p ∧ T ≡ p</p>
+        <p><b>2. Domination Law:</b> p ∨ T ≡ T</p>
+        <p><b>3. Idempotent Law:</b> p ∨ p ≡ p</p>
+        <p><b>4. Double Negation:</b> ¬(¬p) ≡ p</p>
+        <p><b>5. De Morgan's Law:</b></p>
+        <p>¬(p ∧ q) ≡ ¬p ∨ ¬q</p>
+        <p>¬(p ∨ q) ≡ ¬p ∧ ¬q</p>
+
+        <h4>Example</h4>
+        <p>p → q ≡ ¬p ∨ q</p>
+
+        <h4>Exam Question</h4>
+        <p>Define Logical Equivalence and explain De Morgan's Laws.</p>
+    </div>
+</details>
+        </details>
+
+        <details class="question-card">
+            <summary>Q8. Explain Conditional Proposition.</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A Conditional Proposition is a compound statement of the form "If p, then q".</p>
+
+        <h4>Symbol</h4>
+        <p>p → q</p>
+
+        <h4>Important Points</h4>
+        <p>1. p is called the antecedent.</p>
+        <p>2. q is called the consequent.</p>
+        <p>3. It is false only when p is True and q is False.</p>
+
+        <h4>Truth Table</h4>
+        <table border="1" cellpadding="8">
+            <tr><th>p</th><th>q</th><th>p → q</th></tr>
+            <tr><td>T</td><td>T</td><td>T</td></tr>
+            <tr><td>T</td><td>F</td><td>F</td></tr>
+            <tr><td>F</td><td>T</td><td>T</td></tr>
+            <tr><td>F</td><td>F</td><td>T</td></tr>
+        </table>
+
+        <h4>Example</h4>
+        <p>If it rains, then the road becomes wet.</p>
+
+        <h4>Important Formula</h4>
+        <p>p → q ≡ ¬p ∨ q</p>
+
+        <h4>Exam Question</h4>
+        <p>Define Conditional Proposition and construct its truth table.</p>
+    </div>
+</details>
+        </details>
+
+        <details class="question-card">
+            <summary>Q9. What are Converse, Inverse and Contrapositive?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>For a conditional statement p → q, three related statements can be formed.</p>
+
+        <h4>1. Converse</h4>
+        <p>q → p (The hypothesis and conclusion are interchanged.)</p>
+
+        <h4>2. Inverse</h4>
+        <p>¬p → ¬q (Both propositions are negated.)</p>
+
+        <h4>3. Contrapositive</h4>
+        <p>¬q → ¬p (Both propositions are interchanged and negated.)</p>
+
+        <h4>Example</h4>
+        <p>Original: If a number is divisible by 4, then it is even.</p>
+        <p>Converse: If a number is even, then it is divisible by 4.</p>
+        <p>Inverse: If a number is not divisible by 4, then it is not even.</p>
+        <p>Contrapositive: If a number is not even, then it is not divisible by 4.</p>
+
+        <h4>Important Points</h4>
+        <p>1. Original and Contrapositive are logically equivalent.</p>
+        <p>2. Converse and Inverse are logically equivalent.</p>
+
+        <h4>Exam Question</h4>
+        <p>Explain Converse, Inverse and Contrapositive with examples.</p>
+    </div>
+</details>
+        </details>
+
+        <details class="question-card">
+            <summary>Q10. Explain Predicates and Quantifiers.</summary>
+    <div class="answer">
+        <h4>Predicate Definition</h4>
+        <p>A Predicate is a statement containing one or more variables that becomes a proposition when values are assigned to them.</p>
+
+        <h4>Example</h4>
+        <p>P(x): x is greater than 5.</p>
+        <p>If x = 8, P(8) is True.</p>
+        <p>If x = 3, P(3) is False.</p>
+
+        <h4>Quantifier Definition</h4>
+        <p>Quantifiers indicate how many elements in a given domain satisfy a predicate.</p>
+
+        <h4>Types of Quantifiers</h4>
+        <p><b>1. Universal Quantifier (∀):</b> Means "For all".</p>
+        <p>Example: ∀x, x + 0 = x.</p>
+
+        <p><b>2. Existential Quantifier (∃):</b> Means "There exists".</p>
+        <p>Example: ∃x, x² = 4 (in integers).</p>
+
+        <h4>Important Points</h4>
+        <p>1. ∀ represents Universal Quantifier.</p>
+        <p>2. ∃ represents Existential Quantifier.</p>
+        <p>3. The domain tells us the possible values of variables.</p>
+
+        <h4>Applications</h4>
+        <p>1. Mathematical proofs</p>
+        <p>2. Computer Science</p>
+        <p>3. Logical reasoning</p>
+
+        <h4>Exam Question</h4>
+        <p>Define Predicate and Quantifiers. Explain their types with examples.</p>
+    </div>
+</details>
+        </details>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

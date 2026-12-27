@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BCA Smart Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="google-site-verification" content="eMAyQMchOS_oO-1T_zEi1e3JjcSHF4EAE4XVrw62XYA" />
+</head>
+
+<body>
+    <header>
+
+    <div class="logo">
+        BCA Smart Notes
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#units">Notes</a>
+        <a href="#about">About</a>
+    </nav>
+
+</header>
+
+<main id="home">
+
+    <section class="hero">
+
+        <h1>Your BCA Journey Starts Here!</h1>
+
+        <p>
+            Learn important formulas, concepts
+            and exam questions in one place.
+        </p>
+
+        <a href="#units" class="btn">
+            Explore Notes
+        </a>
+
+    </section>
+    <section class="units" id="units">
+
+    <h2>Explore Your BCA Units</h2>
+
+    <p class="section-text">
+        Choose your unit and start learning.
+    </p>
+
+    <div class="unit-container">
+
+        <div class="unit-card">
+            <span>UNIT 01</span>
+            <h3>Set Relation & Function</h3>
+            <p>Sets, Relations, Functions, Groups & Fields</p>
+            <button onclick="openUnit(1)">Explore Unit</button>
+        </div>
+
+        <div class="unit-card">
+            <span>UNIT 02</span>
+            <h3>Mathematical Logic</h3>
+            <p>Statements, Connectives, Normal Forms</p>
+            <button onclick="openUnit(2)">Explore Unit</button>
+        </div>
+
+        <div class="unit-card">
+            <span>UNIT 03</span>
+            <h3>Basic Concept of Graph</h3>
+            <p>Graphs, Paths, Circuits and Properties</p>
+            <button onclick="openUnit(3)">Explore Unit</button>
+        </div>
+
+        <div class="unit-card">
+            <span>UNIT 04</span>
+            <h3>Eulerian & Hamiltonian Graph</h3>
+            <p>Eulerian and Hamiltonian Graphs</p>
+            <button onclick="openUnit(4)">Explore Unit</button>
+        </div>
+
+        <div class="unit-card">
+            <span>UNIT 05</span>
+            <h3>Trees & Spanning Tree</h3>
+            <p>Trees, Kruskal's and Prim's Algorithm</p>
+            <button onclick="openUnit(5)">Explore Unit</button>
+        </div>
+
+    </div>
+
+    <div id="unit-content" class="unit-content" hidden>
+        <h2 id="unit-heading"></h2>
+        <p id="unit-description"></p>
+    </div>
+
+</section>
+
+</main>
+
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>BCA <span>Smart Notes</span></h2>
+            <p>Your smart learning partner.</p>
+            <p>Learn, Practice and Grow with us.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html">All Units</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Study Units</h3>
+            <a href="unit1.html">Unit 1</a>
+            <a href="unit2.html">Unit 2</a>
+            <a href="unit3.html">Unit 3</a>
+            <a href="unit4.html">Unit 4</a>
+            <a href="unit5.html">Unit 5</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>About</h3>
+            <p>Made for BCA students to make learning easier and smarter.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 BCA Smart Notes. All Rights Reserved.</p>
+        <p>Made with ❤️ for Students</p>
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

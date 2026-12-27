@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 3 - Basic Concepts of Graph</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Unit 3 - Basic Concepts of Graph Theory</h1>
+    <button class="back-card-btn"
+onclick="window.location.href='index.html#units'">
+    ← Back to Cards
+</button>
+
+    <section class="notes-section">
+
+        <h2>Unit 3 Study Material</h2>
+
+<!-- Q1 -->
+<details class="question-card">
+<summary>Q1. Define Graph and explain its basic components.</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Graph is a mathematical structure used to represent relationships between objects. It consists of vertices and edges.</p>
+
+<h4>Mathematical Representation</h4>
+<p>G = (V, E)</p>
+<p>V = Set of Vertices</p>
+<p>E = Set of Edges</p>
+
+<h4>Basic Components</h4>
+<p><b>1. Vertex:</b> A point or node in a graph.</p>
+<p><b>2. Edge:</b> A line connecting two vertices.</p>
+<p><b>3. Adjacent Vertices:</b> Two vertices connected by an edge.</p>
+<p><b>4. Degree:</b> Number of edges incident to a vertex.</p>
+
+<h4>Example</h4>
+<p>V = {A, B, C}</p>
+<p>E = {AB, BC, AC}</p>
+<p>Number of vertices = 3</p>
+<p>Number of edges = 3</p>
+
+<h4>Applications</h4>
+<p>Computer networks, social networks and road maps.</p>
+
+<h4>Exam Question</h4>
+<p>Define a graph and explain its basic components with an example.</p>
+</div>
+</details>
+
+<!-- Q2 -->
+<details class="question-card">
+<summary>Q2. Explain Different Types of Graphs.</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>Graphs can be classified into different types according to their structure and properties.</p>
+
+<h4>Types of Graphs</h4>
+<p><b>1. Simple Graph:</b> A graph having no loops and no multiple edges.</p>
+<p><b>2. Multigraph:</b> A graph that may contain multiple edges between the same pair of vertices.</p>
+<p><b>3. Directed Graph:</b> A graph in which edges have directions.</p>
+<p><b>4. Undirected Graph:</b> A graph in which edges have no directions.</p>
+<p><b>5. Null Graph:</b> A graph having vertices but no edges.</p>
+<p><b>6. Complete Graph:</b> A simple graph in which every pair of distinct vertices is connected by an edge.</p>
+<p><b>7. Regular Graph:</b> A graph in which every vertex has the same degree.</p>
+<p><b>8. Connected Graph:</b> A graph in which a path exists between every pair of vertices.</p>
+
+<h4>Important Formula</h4>
+<p>Number of edges in a complete graph:</p>
+<p>Kₙ = n(n - 1) / 2</p>
+
+<h4>Example</h4>
+<p>For K₄, number of edges = 4(4 - 1)/2 = 6.</p>
+
+<h4>Exam Question</h4>
+<p>Explain different types of graphs with suitable examples.</p>
+</div>
+</details>
+
+<!-- Q3 -->
+<details class="question-card">
+<summary>Q3. What is Degree of a Vertex?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>The degree of a vertex is the number of edges incident to that vertex. It is represented by deg(v).</p>
+
+<h4>Types</h4>
+<p><b>1. Isolated Vertex:</b> A vertex having degree zero.</p>
+<p><b>2. Pendant Vertex:</b> A vertex having degree one.</p>
+<p><b>3. Even Degree:</b> A vertex having an even number of incident edges.</p>
+<p><b>4. Odd Degree:</b> A vertex having an odd number of incident edges.</p>
+
+<h4>Important Formula – Handshaking Theorem</h4>
+<p>Sum of degrees of all vertices = 2 × Number of edges.</p>
+<p>Σ deg(v) = 2|E|</p>
+
+<h4>Example</h4>
+<p>If a graph has 4 edges, then the sum of degrees of all vertices is 2 × 4 = 8.</p>
+
+<h4>Important Point</h4>
+<p>The number of vertices having odd degree is always even in an undirected graph.</p>
+
+<h4>Exam Question</h4>
+<p>Define degree of a vertex and explain the Handshaking Theorem.</p>
+</div>
+</details>
+
+<!-- Q4 -->
+<details class="question-card">
+<summary>Q4. Explain Walk, Trail, Path and Circuit.</summary>
+<div class="answer">
+<h4>Definitions</h4>
+<p><b>1. Walk:</b> A sequence of vertices and edges in which repetition is allowed.</p>
+<p><b>2. Trail:</b> A walk in which no edge is repeated.</p>
+<p><b>3. Path:</b> A walk in which no vertex is repeated.</p>
+<p><b>4. Circuit:</b> A closed trail that starts and ends at the same vertex.</p>
+<p><b>5. Cycle:</b> A closed path in which no vertex is repeated except the starting and ending vertex.</p>
+
+<h4>Important Points</h4>
+<p>1. A path does not repeat vertices.</p>
+<p>2. A trail does not repeat edges.</p>
+<p>3. A circuit starts and ends at the same vertex.</p>
+
+<h4>Example</h4>
+<p>A → B → C → D is a path if all vertices are distinct.</p>
+<p>A → B → C → A is a cycle if the intermediate vertices are distinct.</p>
+
+<h4>Exam Question</h4>
+<p>Differentiate between Walk, Trail, Path and Circuit.</p>
+</div>
+</details>
+
+<!-- Q5 -->
+<details class="question-card">
+<summary>Q5. What is a Connected and Disconnected Graph?</summary>
+<div class="answer">
+<h4>Connected Graph</h4>
+<p>A graph is connected if there exists a path between every pair of vertices.</p>
+
+<h4>Disconnected Graph</h4>
+<p>A graph is disconnected if at least one pair of vertices has no path between them.</p>
+
+<h4>Important Points</h4>
+<p>1. A connected graph has only one connected component.</p>
+<p>2. A disconnected graph has two or more connected components.</p>
+<p>3. Every vertex belongs to some connected component.</p>
+
+<h4>Example</h4>
+<p>If vertices A, B and C are connected, and D is separate, the graph is disconnected.</p>
+
+<h4>Applications</h4>
+<p>Computer networks, transportation systems and communication networks.</p>
+
+<h4>Exam Question</h4>
+<p>Define connected and disconnected graphs with examples.</p>
+</div>
+</details>
+
+<!-- Q6 -->
+<details class="question-card">
+<summary>Q6. Explain Complete Graph and Regular Graph.</summary>
+<div class="answer">
+<h4>Complete Graph</h4>
+<p>A simple graph in which every pair of distinct vertices is connected by exactly one edge is called a complete graph.</p>
+
+<h4>Formula</h4>
+<p>Number of edges in Kₙ = n(n - 1)/2</p>
+
+<h4>Regular Graph</h4>
+<p>A graph in which every vertex has the same degree is called a regular graph.</p>
+
+<h4>Important Points</h4>
+<p>1. A complete graph with n vertices has n(n - 1)/2 edges.</p>
+<p>2. Every vertex in Kₙ has degree n - 1.</p>
+<p>3. A graph where every vertex has degree 3 is called a 3-regular graph.</p>
+
+<h4>Example</h4>
+<p>K₃ has 3 vertices and 3 edges.</p>
+<p>Every vertex has degree 2.</p>
+
+<h4>Exam Question</h4>
+<p>Define Complete Graph and Regular Graph with examples and formulas.</p>
+</div>
+</details>
+
+<!-- Q7 -->
+<details class="question-card">
+<summary>Q7. What is a Subgraph?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A graph H is called a subgraph of graph G if all vertices and edges of H are also present in G.</p>
+
+<h4>Mathematical Representation</h4>
+<p>If G = (V, E) and H = (V₁, E₁), then:</p>
+<p>V₁ ⊆ V and E₁ ⊆ E.</p>
+
+<h4>Types</h4>
+<p><b>1. Proper Subgraph:</b> A subgraph that is not equal to the original graph.</p>
+<p><b>2. Spanning Subgraph:</b> A subgraph containing all vertices of the original graph.</p>
+
+<h4>Example</h4>
+<p>If G has vertices {A, B, C} and edges {AB, BC, AC}, then H with vertices {A, B} and edge {AB} is a subgraph.</p>
+
+<h4>Important Point</h4>
+<p>Every graph is a subgraph of itself.</p>
+
+<h4>Exam Question</h4>
+<p>Define Subgraph and explain its types with examples.</p>
+</div>
+</details>
+
+<!-- Q8 -->
+<details class="question-card">
+<summary>Q8. Explain Euler Graph and Hamiltonian Graph.</summary>
+<div class="answer">
+<h4>Euler Graph</h4>
+<p>A connected graph containing an Euler circuit is called an Euler graph. An Euler circuit uses every edge exactly once and returns to the starting vertex.</p>
+
+<h4>Important Condition</h4>
+<p>A connected undirected graph is Eulerian if every vertex has even degree.</p>
+
+<h4>Hamiltonian Graph</h4>
+<p>A graph containing a Hamiltonian cycle is called a Hamiltonian graph. A Hamiltonian cycle visits every vertex exactly once and returns to the starting vertex.</p>
+
+<h4>Difference</h4>
+<p>1. Euler circuit uses every edge exactly once.</p>
+<p>2. Hamiltonian cycle visits every vertex exactly once.</p>
+
+<h4>Important Point</h4>
+<p>Euler focuses on edges, while Hamiltonian focuses on vertices.</p>
+
+<h4>Exam Question</h4>
+<p>Differentiate between Euler Graph and Hamiltonian Graph.</p>
+</div>
+</details>
+
+<!-- Q9 -->
+<details class="question-card">
+<summary>Q9. What is a Bipartite Graph?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A graph is called bipartite if its vertex set can be divided into two disjoint sets such that every edge connects a vertex of one set to a vertex of the other set.</p>
+
+<h4>Important Points</h4>
+<p>1. The two sets have no common vertex.</p>
+<p>2. No edge connects two vertices belonging to the same set.</p>
+<p>3. Every bipartite graph is 2-colorable.</p>
+<p>4. A graph is bipartite if and only if it contains no odd cycle.</p>
+
+<h4>Complete Bipartite Graph</h4>
+<p>A complete bipartite graph connects every vertex of one set to every vertex of the other set.</p>
+
+<h4>Formula</h4>
+<p>For Kₘ,ₙ, number of edges = m × n.</p>
+
+<h4>Example</h4>
+<p>K₂,₃ has 2 × 3 = 6 edges.</p>
+
+<h4>Applications</h4>
+<p>Job assignment, matching problems and social networks.</p>
+
+<h4>Exam Question</h4>
+<p>Define Bipartite Graph and explain Complete Bipartite Graph with an example.</p>
+</div>
+</details>
+
+<!-- Q10 -->
+<details class="question-card">
+<summary>Q10. What is a Planar Graph?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A graph is called planar if it can be drawn on a plane without any edges crossing each other except at their common endpoints.</p>
+
+<h4>Important Terms</h4>
+<p><b>1. Face:</b> A region formed by a planar graph, including the outer region.</p>
+<p><b>2. Planar Embedding:</b> A drawing of a planar graph without edge crossings.</p>
+
+<h4>Euler's Formula</h4>
+<p>V - E + F = 2</p>
+<p>Where:</p>
+<p>V = Number of vertices</p>
+<p>E = Number of edges</p>
+<p>F = Number of faces</p>
+
+<h4>Important Points</h4>
+<p>1. A planar graph can be drawn without crossing edges.</p>
+<p>2. Every tree is planar.</p>
+<p>3. K₅ and K₃,₃ are non-planar graphs.</p>
+
+<h4>Example</h4>
+<p>If V = 4 and E = 6, then F = 2 - 4 + 6 = 4.</p>
+
+<h4>Exam Question</h4>
+<p>Define Planar Graph and explain Euler's formula with an example.</p>
+</div>
+</details>
+
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

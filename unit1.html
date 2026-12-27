@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unit 1 - BCA Smart Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Unit 1 - Study Material</h1>
+    <button class="back-card-btn"
+onclick="window.location.href='index.html#units'">
+    ← Back to Cards
+</button>
+    <section class="unit-details">
+
+    <div class="topic-card">
+
+        <h2>01. Set Relation & Function</h2>
+
+        <p>
+            Learn Sets, Relations, Functions
+            and their important properties.
+        </p>
+
+        <button onclick="showTopics('sets')">
+            Explore Topics
+        </button>
+
+    </div>
+
+
+    <div class="topic-card">
+
+        <h2>02. Group & Fields</h2>
+
+        <p>
+            Learn Groups, Subgroups, Rings
+            and Fields.
+        </p>
+
+        <button onclick="showTopics('groups')">
+            Explore Topics
+        </button>
+
+    </div>
+
+</section>
+<div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your questions..."
+        onkeyup="searchQuestions()"
+    >
+</div>
+<div class="question-controls">
+    <button onclick="showAllQuestions()">Show All</button>
+    <button onclick="hideAllQuestions()">Hide All</button>
+</div>
+<section id="sets-content" class="notes-section" style="display: none;">
+
+    <h2>Unit 1 - Study Material</h2>
+
+    <h3>Part A: Set Relation & Function</h3>
+
+    <details class="question-card">
+        <summary>Q1. What is a Set?</summary>
+
+        <div class="answer">
+            <h4>Definition</h4>
+            <p>
+                A set is a well-defined collection of
+                distinct objects.
+            </p>
+
+            <h4>Example</h4>
+            <p>A = {1, 2, 3, 4}</p>
+
+            <h4>Important Symbols</h4>
+            <p>∈ = Belongs to</p>
+            <p>∉ = Does not belong to</p>
+        </div>
+    </details>
+
+    <details class="question-card">
+        <summary>Q2. What is a Subset?</summary>
+
+        <div class="answer">
+            <h4>Definition</h4>
+            <p>
+                A set A is a subset of B if every
+                element of A is also an element of B.
+            </p>
+
+            <h4>Example</h4>
+            <p>A = {1, 2}, B = {1, 2, 3}</p>
+            <p>Therefore, A ⊆ B.</p>
+        </div>
+    </details>
+
+    <details class="question-card">
+        <summary>Q3. What are Set Operations?</summary>
+
+        <div class="answer">
+            <h4>Important Operations</h4>
+            <p>Union: A ∪ B</p>
+            <p>Intersection: A ∩ B</p>
+            <p>Difference: A - B</p>
+            <p>Complement: A'</p>
+        </div>
+    </details>
+
+    <details class="question-card">
+        <summary>Q4. What is a Power Set?</summary>
+
+        <div class="answer">
+            <h4>Definition</h4>
+            <p>
+                The power set of A is the set of
+                all subsets of A.
+            </p>
+
+            <h4>Formula</h4>
+            <p>Number of subsets = 2ⁿ</p>
+
+            <h4>Example</h4>
+            <p>
+                A = {1, 2}
+            </p>
+            <p>
+                P(A) = {∅, {1}, {2}, {1, 2}}
+            </p>
+        </div>
+    </details>
+    <!-- Question 5 -->
+<details class="question-card">
+    <summary>Q5. What is Cartesian Product?</summary>
+
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>
+            Cartesian Product is the set of all ordered
+            pairs formed from two sets A and B.
+        </p>
+
+        <h4>Formula</h4>
+        <p>A × B = {(a,b) : a ∈ A, b ∈ B}</p>
+
+        <h4>Example</h4>
+        <p>A = {1, 2}, B = {a, b}</p>
+        <p>A × B = {(1,a), (1,b), (2,a), (2,b)}</p>
+
+        <h4>Important Property</h4>
+        <p>n(A × B) = n(A) × n(B)</p>
+    </div>
+</details>
+
+
+<!-- Question 6 -->
+<details class="question-card">
+    <summary>Q6. What is Composition of Relations?</summary>
+
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>
+            Composition of relations combines two relations
+            to form a new relation.
+        </p>
+
+        <h4>Notation</h4>
+        <p>If R is a relation from A to B and S is from B to C,
+        their composition is S ∘ R.</p>
+
+        <h4>Important Point</h4>
+        <p>
+            If (a,b) ∈ R and (b,c) ∈ S,
+            then (a,c) ∈ S ∘ R.
+        </p>
+    </div>
+</details>
+
+
+<!-- Question 7 -->
+<details class="question-card">
+    <summary>Q7. Explain Types of Relations.</summary>
+
+    <div class="answer">
+        <h4>1. Reflexive Relation</h4>
+        <p>Every element is related to itself.</p>
+
+        <h4>2. Symmetric Relation</h4>
+        <p>If aRb, then bRa.</p>
+
+        <h4>3. Transitive Relation</h4>
+        <p>If aRb and bRc, then aRc.</p>
+
+        <h4>4. Equivalence Relation</h4>
+        <p>
+            A relation that is reflexive, symmetric
+            and transitive.
+        </p>
+    </div>
+</details>
+
+
+<!-- Question 8 -->
+<details class="question-card">
+    <summary>Q8. What is Mapping?</summary>
+
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>
+            Mapping is a rule that assigns elements
+            of one set to elements of another set.
+        </p>
+
+        <h4>Types of Mapping</h4>
+        <p>One-One Mapping</p>
+        <p>Many-One Mapping</p>
+        <p>Into Mapping</p>
+        <p>Onto Mapping</p>
+        <p>Bijective Mapping</p>
+    </div>
+</details>
+
+
+<!-- Question 9 -->
+<details class="question-card">
+    <summary>Q9. What is a Mathematical Function?</summary>
+
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>
+            A function is a relation in which every
+            element of the domain has exactly one
+            image in the codomain.
+        </p>
+
+        <h4>Notation</h4>
+        <p>f : A → B</p>
+
+        <h4>Example</h4>
+        <p>f(x) = 2x + 3</p>
+
+        <p>For x = 2, f(2) = 2(2) + 3 = 7.</p>
+    </div>
+</details>
+
+
+<!-- Question 10 -->
+<details class="question-card">
+    <summary>Q10. Explain Exponential and Logarithmic Functions.</summary>
+
+    <div class="answer">
+        <h4>Exponential Function</h4>
+        <p>f(x) = aˣ, where a > 0 and a ≠ 1.</p>
+
+        <h4>Important Laws</h4>
+        <p>aᵐ × aⁿ = aᵐ⁺ⁿ</p>
+        <p>aᵐ ÷ aⁿ = aᵐ⁻ⁿ</p>
+        <p>(aᵐ)ⁿ = aᵐⁿ</p>
+
+        <h4>Logarithmic Function</h4>
+        <p>logₐ(x) = y means aʸ = x.</p>
+
+        <h4>Important Laws</h4>
+        <p>logₐ(mn) = logₐ(m) + logₐ(n)</p>
+        <p>logₐ(m/n) = logₐ(m) - logₐ(n)</p>
+        <p>logₐ(mⁿ) = n logₐ(m)</p>
+    </div>
+</details>
+
+</section>
+<section id="groups-content" style="display: none;">
+
+    <h3>Part B: Group & Fields</h3>
+
+<!-- Question 1 -->
+<details class="question-card">
+    <summary>Q1. What is a Group and Subgroup?</summary>
+    <div class="answer">
+        <h4>Definition of Group</h4>
+        <p>A non-empty set G with a binary operation * is called a group if it satisfies four properties.</p>
+
+        <h4>Four Properties</h4>
+        <p>1. Closure: a * b ∈ G</p>
+        <p>2. Associativity: (a*b)*c = a*(b*c)</p>
+        <p>3. Identity: a*e = e*a = a</p>
+        <p>4. Inverse: a*a⁻¹ = e</p>
+
+        <h4>Subgroup</h4>
+        <p>A non-empty subset H of G which is itself a group under the same operation is called a subgroup.</p>
+
+        <h4>Example</h4>
+        <p>(Z, +) is a group.</p>
+    </div>
+</details>
+
+<!-- Question 2 -->
+<details class="question-card">
+    <summary>Q2. Explain Finite and Infinite Groups.</summary>
+    <div class="answer">
+        <h4>Finite Group</h4>
+        <p>A group having a finite number of elements is called a finite group.</p>
+        <p>Example: ({0,1}, addition modulo 2).</p>
+
+        <h4>Infinite Group</h4>
+        <p>A group having infinitely many elements is called an infinite group.</p>
+        <p>Example: (Z, +), the set of integers under addition.</p>
+
+        <h4>Important Formula</h4>
+        <p>The order of a finite group is the number of elements in it.</p>
+        <p>o(G) = |G|</p>
+    </div>
+</details>
+
+<!-- Question 3 -->
+<details class="question-card">
+    <summary>Q3. What is a Cyclic Group?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A group generated by a single element is called a cyclic group.</p>
+
+        <h4>Notation</h4>
+        <p>G = &lt;a&gt;</p>
+
+        <h4>Example</h4>
+        <p>(Z, +) is a cyclic group generated by 1 or -1.</p>
+
+        <h4>Important Property</h4>
+        <p>Every cyclic group is abelian.</p>
+    </div>
+</details>
+
+<!-- Question 4 -->
+<details class="question-card">
+    <summary>Q4. What is a Permutation Group?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A group consisting of permutations of a set under composition is called a permutation group.</p>
+
+        <h4>Example</h4>
+        <p>The symmetric group S₃ consists of all permutations of three elements.</p>
+
+        <h4>Important Formula</h4>
+        <p>Order of Sₙ = n!</p>
+        <p>For S₃, order = 3! = 6.</p>
+    </div>
+</details>
+
+<!-- Question 5 -->
+<details class="question-card">
+    <summary>Q5. What is Group Homomorphism?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>A function φ: G → H is a homomorphism if it preserves the group operation.</p>
+
+        <h4>Formula</h4>
+        <p>φ(a*b) = φ(a) ∘ φ(b)</p>
+
+        <h4>Important Terms</h4>
+        <p>Kernel: Ker(φ) = {a ∈ G : φ(a) = eH}</p>
+        <p>Image: Im(φ) = {φ(a) : a ∈ G}</p>
+    </div>
+</details>
+
+<!-- Question 6 -->
+<details class="question-card">
+    <summary>Q6. What is Group Isomorphism?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>An isomorphism is a bijective homomorphism between two groups.</p>
+
+        <h4>Important Conditions</h4>
+        <p>1. It preserves the group operation.</p>
+        <p>2. It is one-one.</p>
+        <p>3. It is onto.</p>
+
+        <h4>Notation</h4>
+        <p>G ≅ H</p>
+    </div>
+</details>
+
+<!-- Question 7 -->
+<details class="question-card">
+    <summary>Q7. What is Automorphism?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>An automorphism is an isomorphism of a group onto itself.</p>
+
+        <h4>Notation</h4>
+        <p>φ: G → G</p>
+
+        <h4>Important Property</h4>
+        <p>Every automorphism is a bijective homomorphism.</p>
+    </div>
+</details>
+
+<!-- Question 8 -->
+<details class="question-card">
+    <summary>Q8. What is Endomorphism?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>An endomorphism is a homomorphism from a group to itself.</p>
+
+        <h4>Notation</h4>
+        <p>φ: G → G</p>
+
+        <h4>Important Point</h4>
+        <p>An endomorphism need not be bijective.</p>
+    </div>
+</details>
+
+<!-- Question 9 -->
+<details class="question-card">
+    <summary>Q9. What are Cosets?</summary>
+    <div class="answer">
+        <h4>Definition</h4>
+        <p>If H is a subgroup of G and a belongs to G, then aH and Ha are called left and right cosets.</p>
+
+        <h4>Formulas</h4>
+        <p>Left Coset: aH = {ah : h ∈ H}</p>
+        <p>Right Coset: Ha = {ha : h ∈ H}</p>
+
+        <h4>Important Theorem</h4>
+        <p>Lagrange's Theorem: The order of a subgroup divides the order of a finite group.</p>
+        <p>|G| = [G:H] × |H|</p>
+    </div>
+</details>
+
+<!-- Question 10 -->
+<details class="question-card">
+    <summary>Q10. Explain Fields, Subfields and Rings.</summary>
+    <div class="answer">
+        <h4>Ring</h4>
+        <p>A ring is a non-empty set with addition and multiplication satisfying the ring axioms.</p>
+
+        <h4>Field</h4>
+        <p>A field is a commutative ring with unity in which every non-zero element has a multiplicative inverse.</p>
+
+        <h4>Subfield</h4>
+        <p>A subset of a field which is itself a field under the same operations is called a subfield.</p>
+
+        <h4>Examples</h4>
+        <p>Z (integers) is a ring but not a field.</p>
+        <p>Q (rational numbers) is a field.</p>
+        <p>R (real numbers) is a field.</p>
+    </div>
+</details>
+
+</section>
+<div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your questions..."
+        onkeyup="searchQuestions()"
+    >
+</div>
+<div class="question-controls">
+    <button onclick="showAllQuestions()">Show All</button>
+    <button onclick="hideAllQuestions()">Hide All</button>
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

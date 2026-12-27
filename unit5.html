@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 5 - Trees and Spanning trees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Unit 5 - Trees and Spanning trees</h1>
+    <button class="back-card-btn"
+onclick="window.location.href='index.html#units'">
+    ← Back to Cards
+</button>
+
+    <section class="notes-section">
+
+        <h2>Unit 5 Study Material</h2>
+
+
+<!-- UNIT 5: Q1 -->
+<details class="question-card">
+<summary>Q1. What is a Tree in Graph Theory?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Tree is a connected undirected graph that contains no cycles.</p>
+
+<h4>Important Properties</h4>
+<p>1. A tree is connected.</p>
+<p>2. A tree contains no cycles.</p>
+<p>3. There is exactly one simple path between every pair of vertices.</p>
+<p>4. A tree with n vertices has n - 1 edges.</p>
+
+<h4>Formula</h4>
+<p>E = V - 1</p>
+
+<h4>Example</h4>
+<p>A tree with 5 vertices has 4 edges.</p>
+
+<h4>Applications</h4>
+<p>File systems, family trees and computer networks.</p>
+
+<h4>Exam Question</h4>
+<p>Define Tree and explain its basic properties.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q2 -->
+<details class="question-card">
+<summary>Q2. Explain the Properties of a Tree.</summary>
+<div class="answer">
+<h4>Important Properties</h4>
+<p>1. A tree is connected and acyclic.</p>
+<p>2. A tree with n vertices has exactly n - 1 edges.</p>
+<p>3. There is a unique path between every pair of vertices.</p>
+<p>4. Removing any edge disconnects a tree.</p>
+<p>5. Adding one new edge to a tree creates exactly one cycle.</p>
+<p>6. Every tree with at least two vertices has at least two leaves.</p>
+
+<h4>Important Formula</h4>
+<p>E = V - 1</p>
+
+<h4>Example</h4>
+<p>If V = 8, then E = 8 - 1 = 7.</p>
+
+<h4>Exam Question</h4>
+<p>State and explain the important properties of a tree.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q3 -->
+<details class="question-card">
+<summary>Q3. What is a Rooted Tree?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Rooted Tree is a tree in which one vertex is selected as the root.</p>
+
+<h4>Important Terms</h4>
+<p><b>1. Root:</b> The topmost selected vertex.</p>
+<p><b>2. Parent:</b> The immediate predecessor of a vertex.</p>
+<p><b>3. Child:</b> A vertex directly connected below its parent.</p>
+<p><b>4. Siblings:</b> Vertices having the same parent.</p>
+<p><b>5. Leaf:</b> A vertex having no children.</p>
+<p><b>6. Level:</b> The distance of a vertex from the root.</p>
+<p><b>7. Height:</b> The maximum level or distance from the root to a leaf.</p>
+
+<h4>Applications</h4>
+<p>Organization charts, computer directories and hierarchical data.</p>
+
+<h4>Exam Question</h4>
+<p>Define Rooted Tree and explain its important terminology.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q4 -->
+<details class="question-card">
+<summary>Q4. What is a Binary Tree?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Binary Tree is a rooted tree in which each vertex has at most two children, called the left child and right child.</p>
+
+<h4>Types</h4>
+<p><b>1. Full Binary Tree:</b> Every vertex has either zero or two children.</p>
+<p><b>2. Complete Binary Tree:</b> All levels are completely filled except possibly the last level, which is filled from left to right.</p>
+<p><b>3. Perfect Binary Tree:</b> Every internal vertex has two children and all leaves are at the same level.</p>
+<p><b>4. Skewed Binary Tree:</b> Every internal vertex has only one child.</p>
+
+<h4>Important Formula</h4>
+<p>Maximum number of vertices at level l = 2^l, when root is at level 0.</p>
+<p>Maximum number of vertices in a binary tree of height h = 2^(h+1) - 1.</p>
+
+<h4>Applications</h4>
+<p>Searching, expression trees and data structures.</p>
+
+<h4>Exam Question</h4>
+<p>Define Binary Tree and explain its types.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q5 -->
+<details class="question-card">
+<summary>Q5. What is a Spanning Tree?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Spanning Tree of a connected graph is a subgraph that includes all the vertices of the original graph and is itself a tree.</p>
+
+<h4>Important Properties</h4>
+<p>1. It contains all vertices of the original graph.</p>
+<p>2. It is connected.</p>
+<p>3. It contains no cycles.</p>
+<p>4. If the graph has n vertices, its spanning tree has n - 1 edges.</p>
+
+<h4>Formula</h4>
+<p>Number of edges = V - 1</p>
+
+<h4>Example</h4>
+<p>A connected graph with 5 vertices has a spanning tree containing 4 edges.</p>
+
+<h4>Exam Question</h4>
+<p>Define Spanning Tree and explain its properties with an example.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q6 -->
+<details class="question-card">
+<summary>Q6. Explain the Difference Between Tree and Spanning Tree.</summary>
+<div class="answer">
+<h4>Tree</h4>
+<p>1. A tree is a connected acyclic graph.</p>
+<p>2. It is considered as a graph in its own right.</p>
+<p>3. A tree with n vertices has n - 1 edges.</p>
+
+<h4>Spanning Tree</h4>
+<p>1. A spanning tree is a subgraph of a connected graph.</p>
+<p>2. It contains all vertices of the original graph.</p>
+<p>3. It is connected and acyclic.</p>
+<p>4. It has exactly n - 1 edges.</p>
+
+<h4>Important Point</h4>
+<p>Every spanning tree is a tree, but a spanning tree is defined in relation to an original connected graph.</p>
+
+<h4>Exam Question</h4>
+<p>Differentiate between Tree and Spanning Tree.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q7 -->
+<details class="question-card">
+<summary>Q7. What is a Minimum Spanning Tree (MST)?</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>A Minimum Spanning Tree is a spanning tree of a connected weighted undirected graph whose total edge weight is minimum among all spanning trees.</p>
+
+<h4>Important Properties</h4>
+<p>1. It connects all vertices.</p>
+<p>2. It contains no cycles.</p>
+<p>3. It has n - 1 edges.</p>
+<p>4. Its total edge weight is minimum.</p>
+
+<h4>Example</h4>
+<p>If a spanning tree has edge weights 2, 3 and 4, its total weight is 2 + 3 + 4 = 9.</p>
+
+<h4>Applications</h4>
+<p>Network design, road construction and communication systems.</p>
+
+<h4>Exam Question</h4>
+<p>Define Minimum Spanning Tree and explain its applications.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q8 -->
+<details class="question-card">
+<summary>Q8. Explain Kruskal's Algorithm.</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>Kruskal's Algorithm is a greedy algorithm used to find a Minimum Spanning Tree of a connected weighted undirected graph.</p>
+
+<h4>Steps</h4>
+<p>1. Sort all edges in increasing order of weight.</p>
+<p>2. Select the edge having the smallest weight.</p>
+<p>3. Add the edge if it does not create a cycle.</p>
+<p>4. Repeat until n - 1 edges are selected.</p>
+
+<h4>Important Points</h4>
+<p>1. It uses a greedy approach.</p>
+<p>2. It avoids cycles.</p>
+<p>3. It produces a Minimum Spanning Tree.</p>
+
+<h4>Exam Question</h4>
+<p>Explain Kruskal's Algorithm with a suitable example.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q9 -->
+<details class="question-card">
+<summary>Q9. Explain Prim's Algorithm.</summary>
+<div class="answer">
+<h4>Definition</h4>
+<p>Prim's Algorithm is a greedy algorithm used to find a Minimum Spanning Tree of a connected weighted undirected graph.</p>
+
+<h4>Steps</h4>
+<p>1. Start from any vertex.</p>
+<p>2. Select the minimum-weight edge connecting a selected vertex to an unselected vertex.</p>
+<p>3. Add the new vertex and edge to the tree.</p>
+<p>4. Repeat until all vertices are included.</p>
+
+<h4>Important Points</h4>
+<p>1. It grows a tree from a starting vertex.</p>
+<p>2. It avoids creating cycles.</p>
+<p>3. The final tree has n - 1 edges.</p>
+
+<h4>Exam Question</h4>
+<p>Explain Prim's Algorithm with a suitable example.</p>
+</div>
+</details>
+
+<!-- UNIT 5: Q10 -->
+<details class="question-card">
+<summary>Q10. Explain Applications of Trees and Spanning Trees.</summary>
+<div class="answer">
+<h4>Applications of Trees</h4>
+<p>1. File and folder organization.</p>
+<p>2. Database indexing.</p>
+<p>3. Searching and sorting.</p>
+<p>4. Decision-making systems.</p>
+<p>5. Expression representation.</p>
+
+<h4>Applications of Spanning Trees</h4>
+<p>1. Computer network design.</p>
+<p>2. Telephone network connections.</p>
+<p>3. Road and railway network planning.</p>
+<p>4. Electrical network design.</p>
+
+<h4>Important Points</h4>
+<p>1. A tree has no cycles.</p>
+<p>2. A spanning tree connects all vertices of a connected graph.</p>
+<p>3. A Minimum Spanning Tree minimizes total edge weight.</p>
+
+<h4>Exam Question</h4>
+<p>Explain the applications of Trees and Spanning Trees.</p>
+</div>
+</details>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
